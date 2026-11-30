@@ -1918,3 +1918,8 @@ button.dm-stat.is-active{border:2px solid var(--dm-green);padding:23px;backgroun
     padding: 11px 12px;
   }
 }
+
+/* Navbar tidak menempel pada halaman Pengaduan */
+.kuaNavbar.kuaNavbarStatic {
+  position: static;
+}

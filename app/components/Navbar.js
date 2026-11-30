@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import { usePathname } from 'next/navigation';
 import Link from 'next/link';
 
 const menus = [
@@ -64,6 +65,7 @@ const menus = [
 ];
 
 export default function Navbar() {
+  const pathname = usePathname();
   const [mobileOpen, setMobileOpen] = useState(false);
   const [expanded, setExpanded] = useState('');
 
@@ -73,7 +75,7 @@ export default function Navbar() {
   }
 
   return (
-    <header className="top kuaNavbar">
+    <header className={`top kuaNavbar${pathname === "/pengaduan" ? " kuaNavbarStatic" : ""}`}>
       <div className="wrap kuaNavInner">
         <Link href="/" className="brand kuaBrand" onClick={closeMenu}>
           <img
