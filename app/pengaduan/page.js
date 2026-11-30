@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import { useState } from "react";
 
@@ -306,7 +306,7 @@ export default function PengaduanPage() {
               )}
 
               <label style={labelStyle}>
-                Kategori pengaduan *
+                <span>Kategori pengaduan *</span>
                 <select
                   name="category"
                   value={form.category}
@@ -322,7 +322,7 @@ export default function PengaduanPage() {
               </label>
 
               <label style={labelStyle}>
-                Subjek pengaduan *
+                <span>Subjek pengaduan *</span>
                 <input
                   name="subject"
                   value={form.subject}
@@ -339,7 +339,7 @@ export default function PengaduanPage() {
               </label>
 
               <label style={labelStyle}>
-                Uraian pengaduan *
+                <span>Uraian pengaduan *</span>
                 <textarea
                   name="description"
                   value={form.description}
@@ -453,7 +453,7 @@ export default function PengaduanPage() {
 
           <form onSubmit={trackComplaint} style={{ display: "grid", gap: 12 }}>
             <label style={labelStyle}>
-              Kode pelacakan
+              <span>Kode pelacakan</span>
               <input
                 value={trackingCode}
                 onChange={(event) => {
