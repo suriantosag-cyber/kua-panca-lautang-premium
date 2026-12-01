@@ -27,6 +27,7 @@ const menus = [
       ['Konsultasi Keagamaan', '/profil#layanan-sosial'],
       ['Ajukan Layanan', '/ajukan-layanan'],
       ['Cek Status Berkas', '/cek-status-berkas'],
+      ['Pengaduan Masyarakat', '/pengaduan'],
     ],
   },
   {
