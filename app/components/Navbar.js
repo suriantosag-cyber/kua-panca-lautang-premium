@@ -20,6 +20,9 @@ const menus = [
       ['Layanan Perkawinan', '/profil#layanan-perkawinan'],
       ['Jadwal Akad Nikah', '/jadwal-nikah'],
       ['Bimbingan Perkawinan', '/bimbingan-perkawinan'],
+      ['Kajian Keluarga Sakinah', '/kajian-keluarga-sakinah'],
+      ['Panduan Buku Nikah', '/panduan-buku-nikah'],
+      ['Layanan Pasca-Nikah', '/layanan-pasca-nikah'],
       ['Kemasjidan, Zakat dan Wakaf', '/profil#layanan-kemasjidan'],
       ['Kalkulator Zakat', '/layanan-zakat'],
       ['Layanan Kemasjidan', '/layanan/kemasjidan'],
@@ -139,4 +142,3 @@ export default function Navbar() {
     </header>
   );
 }
-
